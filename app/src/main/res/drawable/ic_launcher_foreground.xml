@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Three equalizer bars: left medium, centre tall, right short. -->
+    <path
+        android:fillColor="#060F13"
+        android:fillAlpha="0.35"
+        android:pathData="M36,56.5 A3.5,3.5 0 0 1 43,56.5 L43,73.5 A3.5,3.5 0 0 1 36,73.5 Z" />
+    <path
+        android:fillColor="#7DD3FC"
+        android:pathData="M36,53.5 A3.5,3.5 0 0 1 43,53.5 L43,70.5 A3.5,3.5 0 0 1 36,70.5 Z" />
+    <path
+        android:fillColor="#060F13"
+        android:fillAlpha="0.35"
+        android:pathData="M50.5,40.5 A3.5,3.5 0 0 1 57.5,40.5 L57.5,77.5 A3.5,3.5 0 0 1 50.5,77.5 Z" />
+    <path
+        android:fillColor="#F4FAFC"
+        android:pathData="M50.5,37.5 A3.5,3.5 0 0 1 57.5,37.5 L57.5,74.5 A3.5,3.5 0 0 1 50.5,74.5 Z" />
+    <path
+        android:fillColor="#060F13"
+        android:fillAlpha="0.35"
+        android:pathData="M65,52.5 A3.5,3.5 0 0 1 72,52.5 L72,69.5 A3.5,3.5 0 0 1 65,69.5 Z" />
+    <path
+        android:fillColor="#7FE0CB"
+        android:pathData="M65,49.5 A3.5,3.5 0 0 1 72,49.5 L72,66.5 A3.5,3.5 0 0 1 65,66.5 Z" />
+</vector>

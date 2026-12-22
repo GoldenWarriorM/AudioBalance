@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Audio Balance</string>
+
+    <!-- Access status -->
+    <string name="access_system">System</string>
+    <string name="access_root">Root</string>
+    <string name="access_none">No access</string>
+    <string name="access_checking">Checking…</string>
+    <string name="access_info_title">Access mode</string>
+    <string name="action_close">Close</string>
+    <string name="action_got_it">Got it</string>
+    <string name="access_info_intro">Audio Balance changes the hidden system setting master_balance. The access mode shows how the app can write it.</string>
+    <string name="mode_root_title">Root</string>
+    <string name="mode_root_desc">Writes through Magisk superuser (su). Recommended: works on Android 17 and applies in every app.</string>
+    <string name="mode_system_title">System</string>
+    <string name="mode_system_desc">Direct write via the WRITE_SECURE_SETTINGS permission. Blocked on recent Android versions.</string>
+    <string name="mode_none_title">No access</string>
+    <string name="mode_none_desc">The balance can\'t be applied until root or system access is granted.</string>
+
+    <!-- Balance -->
+    <string name="no_active_output">No output</string>
+    <string name="cd_balance">Balance %1$d percent</string>
+    <string name="channel_left_short">L</string>
+    <string name="channel_right_short">R</string>
+    <string name="action_center">Center</string>
+    <string name="short_percent_right">R +%1$d%%</string>
+    <string name="short_percent_left">L +%1$d%%</string>
+    <string name="short_percent_zero">0%</string>
+
+    <!-- Toggles -->
+    <string name="tone_title">Test tone</string>
+    <string name="tone_stop">Stop</string>
+    <string name="tone_cd_play">Play test tone</string>
+    <string name="tone_cd_stop">Stop test tone</string>
+    <string name="profiles_toggle">Profiles</string>
+
+    <!-- Profiles -->
+    <string name="profiles_empty">Tuned devices will appear here</string>
+    <string name="cd_delete_profile">Delete profile %1$s</string>
+    <string name="action_allow_bt">Allow Bluetooth</string>
+
+    <!-- Access card -->
+    <string name="access_root_needed_title">Root access needed</string>
+    <string name="access_root_needed_desc">Allow Audio Balance in Magisk to change the system balance.</string>
+    <string name="access_checking_title">Checking access</string>
+    <string name="access_checking_desc">Checking access to the system balance setting.</string>
+    <string name="action_hide">Hide</string>
+    <string name="action_request_root">Request root access</string>
+
+    <!-- Errors -->
+    <string name="error_root_not_granted">Root access was not granted. Allow Audio Balance in Magisk and try again.</string>
+    <string name="error_apply_generic">Could not apply the balance.</string>
+    <string name="error_no_root_access">No root access. Allow Audio Balance in Magisk.</string>
+
+    <!-- Device names and descriptions -->
+    <string name="device_unknown">Device</string>
+    <string name="device_audio_output">Audio output</string>
+    <string name="device_speaker">Phone speaker</string>
+    <string name="device_bluetooth_headphones">Bluetooth headphones</string>
+    <string name="detail_bt_a2dp">Bluetooth · A2DP</string>
+    <string name="detail_bt_sco">Bluetooth · headset</string>
+    <string name="detail_bt_le_audio">Bluetooth · LE Audio</string>
+    <string name="detail_bt_auracast">Bluetooth · Auracast</string>
+    <string name="detail_wired_headset">Wired headset</string>
+    <string name="detail_wired_headphones">Wired headphones</string>
+    <string name="detail_line_analog">Line out</string>
+    <string name="detail_line_digital">Digital out</string>
+    <string name="detail_aux">AUX</string>
+    <string name="detail_usb_headset">USB headset</string>
+    <string name="detail_usb_audio">USB audio</string>
+    <string name="detail_speaker">Phone speaker</string>
+    <string name="detail_audio_output">Audio output</string>
+</resources>

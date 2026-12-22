@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Аудиобаланс</string>
+
+    <!-- Access status -->
+    <string name="access_system">Система</string>
+    <string name="access_root">Root</string>
+    <string name="access_none">Нет доступа</string>
+    <string name="access_checking">Проверка…</string>
+    <string name="access_info_title">Режим доступа</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_got_it">Понятно</string>
+    <string name="access_info_intro">«Аудиобаланс» меняет скрытую системную настройку master_balance. Режим доступа показывает, как приложение может её записывать.</string>
+    <string name="mode_root_title">Root</string>
+    <string name="mode_root_desc">Запись через суперпользователя (su). Рекомендуется: работает на Android 17 и действует во всех приложениях.</string>
+    <string name="mode_system_title">Система</string>
+    <string name="mode_system_desc">Прямая запись через разрешение WRITE_SECURE_SETTINGS. В новых версиях Android заблокирована.</string>
+    <string name="mode_none_title">Нет доступа</string>
+    <string name="mode_none_desc">Баланс не применится, пока не выдан root или системный доступ.</string>
+
+    <!-- Balance -->
+    <string name="no_active_output">Нет выхода</string>
+    <string name="cd_balance">Баланс %1$d процентов</string>
+    <string name="channel_left_short">Л</string>
+    <string name="channel_right_short">П</string>
+    <string name="action_center">Центр</string>
+    <string name="short_percent_right">R +%1$d%%</string>
+    <string name="short_percent_left">L +%1$d%%</string>
+    <string name="short_percent_zero">0%</string>
+
+    <!-- Toggles -->
+    <string name="tone_title">Тест</string>
+    <string name="tone_stop">Стоп</string>
+    <string name="tone_cd_play">Включить тестовый сигнал</string>
+    <string name="tone_cd_stop">Остановить тестовый сигнал</string>
+    <string name="profiles_toggle">Профили</string>
+
+    <!-- Profiles -->
+    <string name="profiles_empty">Здесь появятся настроенные устройства</string>
+    <string name="cd_delete_profile">Удалить профиль %1$s</string>
+    <string name="action_allow_bt">Разрешить Bluetooth</string>
+
+    <!-- Access card -->
+    <string name="access_root_needed_title">Нужен root</string>
+    <string name="access_root_needed_desc">Разрешите «Аудиобаланс» в Magisk, чтобы менять системный баланс.</string>
+    <string name="access_checking_title">Проверка доступа</string>
+    <string name="access_checking_desc">Проверяем доступ к системной настройке баланса.</string>
+    <string name="action_hide">Скрыть</string>
+    <string name="action_request_root">Запросить доступ</string>
+
+    <!-- Errors -->
+    <string name="error_root_not_granted">Root-доступ не выдан. Разрешите «Аудиобаланс» в Magisk и повторите.</string>
+    <string name="error_apply_generic">Не удалось применить баланс.</string>
+    <string name="error_no_root_access">Нет root-доступа. Разрешите «Аудиобаланс» в Magisk.</string>
+
+    <!-- Device names and descriptions -->
+    <string name="device_unknown">Устройство</string>
+    <string name="device_audio_output">Аудиовыход</string>
+    <string name="device_speaker">Динамик телефона</string>
+    <string name="device_bluetooth_headphones">Bluetooth-наушники</string>
+    <string name="detail_bt_a2dp">Bluetooth · A2DP</string>
+    <string name="detail_bt_sco">Bluetooth · гарнитура</string>
+    <string name="detail_bt_le_audio">Bluetooth · LE Audio</string>
+    <string name="detail_bt_auracast">Bluetooth · Auracast</string>
+    <string name="detail_wired_headset">Проводная гарнитура</string>
+    <string name="detail_wired_headphones">Проводные наушники</string>
+    <string name="detail_line_analog">Линейный выход</string>
+    <string name="detail_line_digital">Цифровой выход</string>
+    <string name="detail_aux">AUX</string>
+    <string name="detail_usb_headset">USB-гарнитура</string>
+    <string name="detail_usb_audio">USB-аудио</string>
+    <string name="detail_speaker">Динамик телефона</string>
+    <string name="detail_audio_output">Аудиовыход</string>
+</resources>
